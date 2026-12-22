@@ -718,7 +718,7 @@ $("#tgen").onclick=async()=>{
 };
 
 // ---- настройка: только цвет неба, из готовых вариантов
-const THEMES=[["Аква","aqua"],["Лайм","lime"],["Закат","sunset"],["Аметист","violet"],["Сакура","rose"],["Ночь","night"],["Джоджолион","jojo"]];
+const THEMES=[["Аква","aqua"],["Лайм","lime"],["Закат","sunset"],["Аметист","violet"],["Сакура","rose"],["Ночь","night"],["Лион","jojo"]];
 let TH=LS.get("st_th","aqua");if(!THEMES.some(t=>t[1]===TH))TH="aqua";
 function applyTh(){
   document.documentElement.dataset.th=TH;
